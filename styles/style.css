@@ -284,7 +284,9 @@ ul.title-content-list > li > .content { /* other link formatting*/
     }
 
  
-
+ul.title-content-list > li > .content {
+    font-size: 24pt;
+}
 
     .index__buttons {
   cursor: pointer;
